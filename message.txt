@@ -1,0 +1,550 @@
+      {
+        "modId": "65AD7BE594439A52",
+        "name": "ACE All in One Dev",
+        "version": ""
+      },
+      {
+        "modId": "597697D81A1EA202",
+        "name": "RTSOG Reskin Core",
+        "version": ""
+      },
+      {
+        "modId": "67157D26A0DBD033",
+        "name": "Zimnitrita",
+        "version": ""
+      },
+      {
+        "modId": "60612C225328522E",
+        "name": "No Weapon Drop Unconscious",
+        "version": ""
+      },
+      {
+        "modId": "62F364B35E9B51B0",
+        "name": "Wirecutters 2",
+        "version": ""
+      },
+      {
+        "modId": "64722DADC53CB75E",
+        "name": "NV-System",
+        "version": ""
+      },
+      {
+        "modId": "65EA34D181AEF10A",
+        "name": "NV-System - Extra Colors",
+        "version": ""
+      },
+      {
+        "modId": "6632F94B46173164",
+        "name": "Rayzi Utils",
+        "version": ""
+      },
+      {
+        "modId": "684754EB3DA81A26",
+        "name": "SDV - Vehicle Only",
+        "version": ""
+      },
+      {
+        "modId": "606B100247F5C709",
+        "name": "Bacon Loadout Editor",
+        "version": ""
+      },
+      {
+        "modId": "65157D09F042428A",
+        "name": "GRS - Apparel",
+        "version": ""
+      },
+      {
+        "modId": "65A61CDAA00A916E",
+        "name": "RHS To US Arsenal",
+        "version": ""
+      },
+      {
+        "modId": "5AB301290317994A",
+        "name": "Bacon Suppressors",
+        "version": ""
+      },
+      {
+        "modId": "687CD82F6E41D627",
+        "name": "Attachment Framework-Core",
+        "version": ""
+      },
+      {
+        "modId": "669715C2A372A47A",
+        "name": "VRT - Inked",
+        "version": ""
+      },
+      {
+        "modId": "620E426C34BE0D17",
+        "name": "Laser Rangefinder",
+        "version": ""
+      },
+      {
+        "modId": "6319242B050D1483",
+        "name": "Caps Weapon Pack",
+        "version": ""
+      },
+      {
+        "modId": "629B2BA37EFFD577",
+        "name": "WCS_Armaments",
+        "version": ""
+      },
+      {
+        "modId": "5C9758250C8C56F1",
+        "name": "Bon Action Animations",
+        "version": ""
+      },
+      {
+        "modId": "612F512CD4CB21D5",
+        "name": "WCS_Earplugs",
+        "version": ""
+      },
+      {
+        "modId": "6467223AA92F22DB",
+        "name": "JSOC-NMU Flags",
+        "version": ""
+      },
+      {
+        "modId": "673000F43C78491F",
+        "name": "CDD Darkline Devgru",
+        "version": ""
+      },
+      {
+        "modId": "66D801926BE7DDFB",
+        "name": "CDD Darkline CAG",
+        "version": ""
+      },
+      {
+        "modId": "65B37A9BF7E1F14A",
+        "name": "Jeans",
+        "version": ""
+      },
+      {
+        "modId": "671C218104CC960F",
+        "name": "Scuba Diving Fins",
+        "version": ""
+      },
+      {
+        "modId": "6738DB574AAA1CB4",
+        "name": "Advanced Zeroing System",
+        "version": ""
+      },
+      {
+        "modId": "65945C5198D621F4",
+        "name": "NoFatigue",
+        "version": ""
+      },
+      {
+        "modId": "65D864839D41BC5E",
+        "name": "Caps Weapon Pack MP7 Fix",
+        "version": ""
+      },
+      {
+        "modId": "5E389BB9F58B79A6",
+        "name": "SpaceCore",
+        "version": ""
+      },
+      {
+        "modId": "66F604C73B5588B8",
+        "name": "CHAMPS_SEAL_MOD",
+        "version": ""
+      },
+      {
+        "modId": "BADC0DEDABBEDA5E",
+        "name": "RHS - Content Pack 02",
+        "version": ""
+      },
+      {
+        "modId": "5CAB06A845A6DC18",
+        "name": "Units Map Markers",
+        "version": ""
+      },
+      {
+        "modId": "610B4484DBB3FB88",
+        "name": "Diving Mod",
+        "version": ""
+      },
+      {
+        "modId": "5ABD0CB57F7E9EB1",
+        "name": "RIS Laser Attachments",
+        "version": ""
+      },
+      {
+        "modId": "595F2BF2F44836FB",
+        "name": "RHS - Status Quo",
+        "version": ""
+      },
+      {
+        "modId": "672540D99AEAE0BF",
+        "name": "SDV - Dive Package",
+        "version": ""
+      },
+      {
+        "modId": "66CC66046FA127DA",
+        "name": "CDD Darkline Core",
+        "version": ""
+      },
+      {
+        "modId": "65B5752219D68A23",
+        "name": "Epinephrine Autoinjector",
+        "version": ""
+      },
+      {
+        "modId": "5994614FB5AD35C2",
+        "name": "RHIB",
+        "version": ""
+      },
+      {
+        "modId": "59EAA899751805DF",
+        "name": "Stun Grenade",
+        "version": ""
+      },
+      {
+        "modId": "65AD7D0D9941A380",
+        "name": "ACE Core Dev",
+        "version": ""
+      },
+      {
+        "modId": "6174A376E06661BF",
+        "name": "Brutal Voices",
+        "version": ""
+      },
+      {
+        "modId": "630F1AC8314484E8",
+        "name": "Caps Prop Flags",
+        "version": ""
+      },
+      {
+        "modId": "645F08FA9E7CDEDE",
+        "name": "Attachment Framework",
+        "version": ""
+      },
+      {
+        "modId": "5EDD75DF71B9AE29",
+        "name": "DDM4ISR",
+        "version": ""
+      },
+      {
+        "modId": "5D0551624969C92E",
+        "name": "Zeliks Character",
+        "version": ""
+      },
+      {
+        "modId": "1337C0DE5DABBEEF",
+        "name": "RHS - Content Pack 01",
+        "version": ""
+      },
+      {
+        "modId": "65DACC64CE785B6C",
+        "name": "GRS - Dev Framework",
+        "version": ""
+      },
+      {
+        "modId": "628F720BC527C143",
+        "name": "Rayzis Optics",
+        "version": ""
+      },
+      {
+        "modId": "654D46CF13047EB5",
+        "name": "VKNG_Caps_Weapon_Pack_Fix",
+        "version": ""
+      },
+      {
+        "modId": "657B064AE0E231DF",
+        "name": "GRS - Patches",
+        "version": ""
+      },
+      {
+        "modId": "6708A2497129CDEE",
+        "name": "SWAG Infiltration Methods 2.0",
+        "version": ""
+      },
+      {
+        "modId": "68B90848B6F2AD62",
+        "name": "Flavs GRS Patches",
+        "version": ""
+      },
+      {
+        "modId": "687ED749A78F4E56",
+        "name": "Flavs Loading Screens",
+        "version": ""
+      },
+      {
+        "modId": "68E03EA95906E09A",
+        "name": "MH-6M Fastroping",
+        "version": ""
+      },
+      {
+        "modId": "64900A5A31F5DCB5",
+        "name": "MRZR",
+        "version": ""
+      },
+      {
+        "modId": "663B2784961621FB",
+        "name": "VT4 - FRM",
+        "version": ""
+      },
+      {
+        "modId": "60ED3CC6E7E40221",
+        "name": "Sikorsky H60 Project",
+        "version": ""
+      },
+      {
+        "modId": "65930CB4CD0237B2",
+        "name": "Parachute Framework",
+        "version": ""
+      },
+      {
+        "modId": "5994AD5A9F33BE57",
+        "name": "Game Master FX",
+        "version": ""
+      },
+      {
+        "modId": "646E249764095363",
+        "name": "T.A.O RHS AND WP PACK COMPAT",
+        "version": ""
+      },
+      {
+        "modId": "6473688F8018EC13",
+        "name": "VRT - Props",
+        "version": ""
+      },
+      {
+        "modId": "672B0395726428B6",
+        "name": "506IRRU - Enhanced Radio",
+        "version": ""
+      },
+      {
+        "modId": "67155E4FA696E2FF",
+        "name": "Dam Neck Training HQ",
+        "version": ""
+      },
+      {
+        "modId": "64854C15BAC7BF71",
+        "name": "Zees Military Props",
+        "version": ""
+      },
+      {
+        "modId": "65A0479E2CE4E22D",
+        "name": "CHAMPS WEAPONS",
+        "version": ""
+      },
+      {
+        "modId": "6603296A46296A00",
+        "name": "Breakers Jeans and Tees",
+        "version": ""
+      },
+      {
+        "modId": "65183608D6DA5728",
+        "name": "GRS - Belts & Bags & Droplegs",
+        "version": ""
+      },
+      {
+        "modId": "68AB562502EB08A3",
+        "name": "CHAMPS_BEARDS",
+        "version": ""
+      },
+      {
+        "modId": "66B520470A95BE6E",
+        "name": "CHAMPS_PLAIN_APPAREL",
+        "version": ""
+      },
+      {
+        "modId": "688F21E01C00D8BC",
+        "name": "ACE Dev Demand Surrender",
+        "version": ""
+      },
+      {
+        "modId": "64DE57C0A1601D14",
+        "name": "Lunacy Audio",
+        "version": ""
+      },
+      {
+        "modId": "5964E0B3BB7410CE",
+        "name": "Game Master Enhanced",
+        "version": ""
+      },
+      {
+        "modId": "68B63B5DD50400BF",
+        "name": "Tactical Radio",
+        "version": ""
+      },
+      {
+        "modId": "65E80E3A30BF1438",
+        "name": "GRS_PMC_GEAR",
+        "version": ""
+      },
+      {
+        "modId": "6737675F7F2D6992",
+        "name": "GRS - PMC",
+        "version": ""
+      },
+      {
+        "modId": "5F268647F8A1A1F4",
+        "name": "CRX Enfusion A.I.",
+        "version": ""
+      },
+      {
+        "modId": "68D9294EC222F8A0",
+        "name": "Tactical Ladder Realistic",
+        "version": ""
+      },
+      {
+        "modId": "673F47A1192A73DD",
+        "name": "Nasty420 M700",
+        "version": ""
+      },
+      {
+        "modId": "65C4BCC1F80C2E1F",
+        "name": "BM - Gear Tex Additions - GRS",
+        "version": ""
+      },
+      {
+        "modId": "67311A78A2BBD67F",
+        "name": "DICKSON-UH60-53",
+        "version": ""
+      },
+      {
+        "modId": "5F4C9B2A1E3D8C7F",
+        "name": "DynamicTriggers",
+        "version": ""
+      },
+      {
+        "modId": "68ECD1D3779348F0",
+        "name": "BWR - Better Radio",
+        "version": ""
+      },
+      {
+        "modId": "68D40B4560B0AF78",
+        "name": "GM Markers",
+        "version": ""
+      },
+      {
+        "modId": "6714DAB309434B90",
+        "name": "GM Tweaks",
+        "version": ""
+      },
+      {
+        "modId": "68FAD6931297FC52",
+        "name": "Chess",
+        "version": ""
+      },
+      {
+        "modId": "59BA048FA618471A",
+        "name": "Shrapnel 2.0",
+        "version": ""
+      },
+      {
+        "modId": "631CC0C323562CC7",
+        "name": "Realism Overhaul - Lighting",
+        "version": ""
+      },
+      {
+        "modId": "68A281985648F2E5",
+        "name": "UNCAG GRS Patch",
+        "version": ""
+      },
+      {
+        "modId": "65F64CB24691EA06",
+        "name": "USASOC CAG Patches",
+        "version": ""
+      },
+      {
+        "modId": "62BB6E9B66B47FF3",
+        "name": "SOC-A Seals Patches",
+        "version": ""
+      },
+      {
+        "modId": "6683354D5D20E1AE",
+        "name": "DEVGRU Blue Squadron Patches",
+        "version": ""
+      },
+      {
+        "modId": "685415D9EAD645B9",
+        "name": "Tactical Combat Casualty Care",
+        "version": ""
+      },
+      {
+        "modId": "66D470CA65A1005A",
+        "name": "SWAG Garmin",
+        "version": ""
+      },
+      {
+        "modId": "686569A7BA2B0030",
+        "name": "DG Freedom Class LCS",
+        "version": ""
+      },
+      {
+        "modId": "61110CC4F1FF9C8A",
+        "name": "Placeables for GM byHeine",
+        "version": ""
+      },
+      {
+        "modId": "68514742B24D56B7",
+        "name": "FOF Game Master",
+        "version": ""
+      },
+      {
+        "modId": "68E13DB914127404",
+        "name": "Operations Briefing System",
+        "version": ""
+      },
+      {
+        "modId": "656AC01634459D8D",
+        "name": "Map Drawing",
+        "version": ""
+      },
+      {
+        "modId": "6895118BA6A60D17",
+        "name": "TCCC Prop Signs",
+        "version": ""
+      },
+      {
+        "modId": "652936E5B6D936C5",
+        "name": "Ohio Ordinance HCAR",
+        "version": ""
+      },
+      {
+        "modId": "68E10EC09CA2FA07",
+        "name": "USS Khe Sanh - LHD",
+        "version": ""
+      },
+      {
+        "modId": "69348685EF621077",
+        "name": "GRS - ATAK BETA",
+        "version": ""
+      },
+      {
+        "modId": "694F3CF17DD82047",
+        "name": "PACT Shot Timer",
+        "version": ""
+      },
+      {
+        "modId": "6936B56C03BEC941",
+        "name": "ThirdPersonVehicleOnly",
+        "version": ""
+      },
+      {
+        "modId": "62D0296639566639",
+        "name": "Caps Maritime Assets",
+        "version": ""
+      },
+      {
+        "modId": "68C92240EF74240A",
+        "name": "Realistic Helicopter Overhaul",
+        "version": ""
+      },
+      {
+        "modId": "68DA09DCE40A05E6",
+        "name": "VRT x Breachable Doors Compat",
+        "version": ""
+      },
+      {
+        "modId": "66CD105846EAA65D",
+        "name": "Darkline - Breaching Shotgun",
+        "version": ""
+      },
+      {
+        "modId": "65AD60E204191D37",
+        "name": "Realistic Combat Drones",
+        "version": ""
+      }
